@@ -1,8 +1,8 @@
-Welcome to the enablement wiki! See the [Contribution Guidelines](https://github.com/NYCPPE/enablement#contribution-guidelines) for an outline of how to contribute, and the [example article](https://github.com/NYCPPE/enablement/wiki/Template-Wiki-Page) for a template how-to.
+Welcome to the enablement wiki! See the [Contribution Guidelines](https://github.com/NYCPPE/enablement#contribution-guidelines) for an outline of how to contribute, and the [example article](https://github.com/NYCPPE/enablement/wiki/How-to-Make-How-To-Pages) for a template how-to.
 
 ## Contents
 
-0.  [Template Wiki Page](https://github.com/NYCPPE/enablement/wiki/Template-Wiki-Page)
+0.  [Template Wiki Page](https://github.com/NYCPPE/enablement/wiki/How-to-Make-How-To-Pages)
 1.  Production & Manufacturing
     - Verks
       - [Preparing & Packaging Verks](https://github.com/NYCPPE/enablement/wiki/Preparing-and-Packaging-Verks)

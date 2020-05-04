@@ -2,7 +2,7 @@
 
 ## Before You Begin
 
- - List anything your audience should have prepared or otherwise figured out before they dive in. For example, a manufacturing or packaging page might list tools and components needed.
+ - List anything your audience should have prepared or otherwise figured out before they dive in. For example, a manufacturing or packaging page might list tools and components needed. Also try to include links (possibly to other pages in this wiki hint hint) on what to do if you *don't* have one of these prerequisites satisfied.
 
 ## Quickstart
 

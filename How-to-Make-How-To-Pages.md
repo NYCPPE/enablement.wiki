@@ -1,9 +1,13 @@
 **In this doc, you'll learn:** how to structure a clear how-to similar to the other pages in this wiki. This 'what you'll learn' item should come at the top, and be a very concise summary of the one or at most two things you'll learn in this page. If you've got more things to tell people, make more pages; when articles get too long, they're too hard to absorb.
 
+## Before You Begin
+
+ - List anything your audience should have prepared or otherwise figured out before they dive in. For example, a manufacturing or packaging page might list tools and components needed.
+
 ## Quickstart
 
  - Your first section should be a bullet list 'Quickstart' section.
- - The quickstart should walk people through the steps of completing the most wrote, basic version of the task; special cases, editorial comments or other items that aren't absolutely mandatory for basic success don't belong in the quickstart.
+ - The quickstart should walk people through the steps of completing the most wrote, basic version of the task, or give a broad overview of the process; special cases, editorial comments or other items that aren't absolutely mandatory for basic success don't belong in the quickstart.
  - End your quickstart with an example of what success looks like: you should have a short bullet list of simple, explicit steps. Also include where to go if the quickstart isn't enough - probably to [opening an issue](https://github.com/NYCPPE/enablement/issues/new)
 
 ## Get Help

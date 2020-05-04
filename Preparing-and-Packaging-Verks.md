@@ -28,7 +28,7 @@ Still need help after reading the instructions below? [Open an issue](https://gi
 
 **Goal:** get verk frames stacked into tidy blocks of 10 so they are compact and don't get bent up in handling.
 
-**Video demo:** [https://www.youtube.com/watch?v=DONyEZ-F1J0](Stacking & Packing Pt. 1)
+**Video demo:** [Stacking & Packing Pt. 1](https://www.youtube.com/watch?v=DONyEZ-F1J0)
 
 **Tip: verk jig:** per the video, making a very simple jig can help with frame stacking. The ones we made at Resistor were just scrap wood with holes in which to insert some scrap dowel, positioned at the two inside corners of the verk frame.
 
@@ -44,7 +44,7 @@ Note for this method, you only want two elastics on your stack, the ones on the 
 
 **Goal:** make a tidy package of 50 Verk frames and shields including assembly instructions, disclaimer and quarantine date.
 
-**Video demo:** [https://www.youtube.com/watch?v=l_eApFZMZKw](Stacking & Packing Pt. 2)
+**Video demo:** [Stacking & Packing Pt. 2](https://www.youtube.com/watch?v=l_eApFZMZKw)
 
 Steps:
 

@@ -38,7 +38,7 @@ Injection molded verk frames can have a seam along the forehead that some people
 
 Note for this method, you only want two elastics on your stack, the ones on the curly ends; just leave off the center one mentioned in the previous section.
 
-**Video demo:** TBD
+**Video demo:** [Flame Polishing Verk Frames](https://youtu.be/KNLX-pjdjx4 )
 
 ## Packing Verk Frames
 

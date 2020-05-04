@@ -8,7 +8,6 @@
 
  - Your first section should be a bullet list 'Quickstart' section.
  - The quickstart should walk people through the steps of completing the most wrote, basic version of the task, or give a broad overview of the process; special cases, editorial comments or other items that aren't absolutely mandatory for basic success don't belong in the quickstart.
- - End your quickstart with an example of what success looks like: you should have a short bullet list of simple, explicit steps. Also include where to go if the quickstart isn't enough - probably to [opening an issue](https://github.com/NYCPPE/enablement/issues/new)
 
 ## Get Help
 

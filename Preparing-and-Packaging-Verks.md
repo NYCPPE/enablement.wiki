@@ -20,10 +20,6 @@ To complete this how-to, you'll need:
  - Seal package
  - Place a [label](https://github.com/NYCPPE/enablement/blob/master/general/Avery5262EasyPeelAddressLabels.ai) on the outside of each package indicating contents and a 'Do Not Distribute until (3 days from the date of packaging)' note.
 
-## Get Help
-
-Still need help after reading the instructions below? [Open an issue](https://github.com/NYCPPE/enablement/issues/new) and we'll try to clarify.
-
 ## Stacking Verk Frames
 
 **Goal:** get verk frames stacked into tidy blocks of 10 so they are compact and don't get bent up in handling.

@@ -1,11 +1,11 @@
-**In this doc, you'll learn:** how to prepare a package of verk frames and shields for distribution.
+**In this doc, you'll learn:** how to prepare a package of verk frames and visors for distribution.
 
 ## Before You Begin
 
 To complete this how-to, you'll need:
 
  - Verk frames (don't have any? See https://github.com/NYCPPE/enablement/wiki/Printing-or-Manufacturing-Verk-Frames)
- - Hole punched verk transparencies (don't have any? See https://github.com/NYCPPE/enablement/wiki/Hole-Punching-Verk-Shields)
+ - Hole punched verk transparencies for visors (don't have any? See https://github.com/NYCPPE/enablement/wiki/Hole-Punching-Verk-Shields)
  - Lots of elastics (our favorite: [Staples #16 rubber bands](https://www.staples.com/Staples-Economy-Rubber-Bands-Size-16-1-lb/product_808576))
  - Big giant zip top bags (our favorite: [13"x18" 3 mil uline zip tops](https://www.uline.com/Product/Detail/S-13422/Slider-Zip-Bags/13-x-18-3-Mil-Slider-Zip-Bags) )
  - Printer labels (our favorite: [Avery 5262's](https://www.staples.com/Avery-5262-White-Laser-Address-Labels-1-1-3-x-4/product_210013)) OR large sticky notes
@@ -32,7 +32,7 @@ To complete this how-to, you'll need:
 
 Injection molded verk frames can have a seam along the forehead that some people find irritating. One way to eliminate this is to melt it off with a blowtorch, but be careful! You can make the problem worse if you overdo it with the fire and fuse the frames together.
 
-Note for this method, you only want two elastics on your stack, the ones on the curly ends; just leave off the center one mentioned in the previous section.
+Note for this method, you only want two elastics on your stack, the ones on the curly ends of the frames; just leave off the center one mentioned in the previous section.
 
 **Video demo:** [Flame Polishing Verk Frames](https://youtu.be/KNLX-pjdjx4 )
 

@@ -2,7 +2,7 @@
 
 ## Before You Begin
 
-Materials (makes about 100 frames):
+Materials (makes about 100 shields):
 
  - 100 clear plastic sheets: 5-15 mil, 9"x9-13"
  - 50 yards of elastic ribbon, and scissors that can cut it

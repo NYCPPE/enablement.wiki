@@ -7,7 +7,7 @@
 
 ## Quickstart
 
- - Select a clear plastic you can buy separated with tissue paper.
+ - Select a clear plastic you can buy that comes separated with tissue paper between each transparency.
  - Laser cut holes in it according to [this pattern](https://github.com/NYCPPE/enablement/blob/master/verks/6holePunchPattern.ai)
     - begin with a test to make sure the pattern fits your verk frames
     - experiment to see how many your laser cutter can cut at once, to maximize speed.

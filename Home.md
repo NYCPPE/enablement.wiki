@@ -14,7 +14,7 @@ Welcome to the enablement wiki! See the [Contribution Guidelines](https://github
 - [Shield Types and their Pros & Cons](https://github.com/NYCPPE/enablement/wiki/Shield-Types-and-their-Pros-&-Cons)
 
 - Verks
-  - [How to Prepare & Package Verks](https://github.com/NYCPPE/enablement/wiki/Preparing-and-Packaging-Verks)
+  - [How to Prepare & Package Verks](https://github.com/NYCPPE/enablement/wiki/How-to-Prepare-&-Package-Verks)
   - [Tips for Printing or Manufacturing Verk frames](https://github.com/NYCPPE/enablement/wiki/Printing-or-Manufacturing-Verk-Frames)
   - [Tips for Hole Punching Verk Visors](https://github.com/NYCPPE/enablement/wiki/Hole-Punching-Verk-Shields)
 - WISCs

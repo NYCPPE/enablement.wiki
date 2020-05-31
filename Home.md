@@ -5,14 +5,19 @@ Welcome to the enablement wiki! See the [Contribution Guidelines](https://github
 0.  [How To Make How To Pages](https://github.com/NYCPPE/enablement/wiki/How-to-Make-How-To-Pages)
 
 ### For Makers and Manufacturers 
-    - Verks
-      - [How to Prepare & Package Verks](https://github.com/NYCPPE/enablement/wiki/Preparing-and-Packaging-Verks)
-      - [Tips for Printing or Manufacturing Verk frames](https://github.com/NYCPPE/enablement/wiki/Printing-or-Manufacturing-Verk-Frames)
-      - [Tips for Hole Punching Verk Visors](https://github.com/NYCPPE/enablement/wiki/Hole-Punching-Verk-Shields)
-    - WISCs
-      - [How to Prepare & Package WISCs](https://github.com/NYCPPE/enablement/wiki/Preparing-and-Packaging-WISCs)
+
+- Verks
+  - [How to Prepare & Package Verks](https://github.com/NYCPPE/enablement/wiki/Preparing-and-Packaging-Verks)
+  - [Tips for Printing or Manufacturing Verk frames](https://github.com/NYCPPE/enablement/wiki/Printing-or-Manufacturing-Verk-Frames)
+  - [Tips for Hole Punching Verk Visors](https://github.com/NYCPPE/enablement/wiki/Hole-Punching-Verk-Shields)
+- WISCs
+  - [How to Prepare & Package WISCs](https://github.com/NYCPPE/enablement/wiki/Preparing-and-Packaging-WISCs)
+
+### For Couriers and Distributors
+
+ - TBD
 
 ### For Community Organizers
 
-    - [How to Set Up Production Lines](https://github.com/NYCPPE/enablement/wiki/Setting-Up-Production-Lines)
-    - [How to Establish Contacts With Users](https://github.com/NYCPPE/enablement/wiki/Establishing-Contacts-with-Users) 
+- [How to Set Up Production Lines](https://github.com/NYCPPE/enablement/wiki/Setting-Up-Production-Lines)
+- [How to Establish Contacts With Users](https://github.com/NYCPPE/enablement/wiki/Establishing-Contacts-with-Users) 

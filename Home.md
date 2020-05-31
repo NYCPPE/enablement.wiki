@@ -11,6 +11,8 @@ Welcome to the enablement wiki! See the [Contribution Guidelines](https://github
 
 ### For Makers and Manufacturers 
 
+- [Shield Types and their Pros & Cons](https://github.com/NYCPPE/enablement/wiki/Shield-Types-and-their-Pros-&-Cons)
+
 - Verks
   - [How to Prepare & Package Verks](https://github.com/NYCPPE/enablement/wiki/Preparing-and-Packaging-Verks)
   - [Tips for Printing or Manufacturing Verk frames](https://github.com/NYCPPE/enablement/wiki/Printing-or-Manufacturing-Verk-Frames)

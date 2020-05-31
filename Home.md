@@ -5,7 +5,7 @@ Welcome to the enablement wiki! See the [Contribution Guidelines](https://github
 ### For Community Organizers
 
 - [How to Start Bootstrapping a PPE Community]()
-- [How to Organize Production Lines](https://github.com/NYCPPE/enablement/wiki/Setting-Up-Production-Lines)
+- [How to Organize Production Lines](https://github.com/NYCPPE/enablement/wiki/How-to-Organzie-Production-Lines)
 - [How to Establish Contacts With Users](https://github.com/NYCPPE/enablement/wiki/Establishing-Contacts-with-Users) 
 
 ### For Makers and Manufacturers 

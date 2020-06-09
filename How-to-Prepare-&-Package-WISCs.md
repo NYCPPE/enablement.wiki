@@ -9,7 +9,7 @@ Materials (makes about 100 shields):
  - 100 1"x1"x6" foam blocks, preferably self-adhering on the long edge
  - Powered stapler + 400 office staples
  - 10 clear 13 gallon recycling bags
- - 10 disclaimer notices (bottom half only of [this page](https://github.com/NYCPPE/enablement/blob/master/verks/3dVerkAssembly.pdf))
+ - 10 disclaimer notices ([this page](https://github.com/NYCPPE/enablement/blob/master/general/FaceShieldDisclaimer.pdf))
 
 ## Quickstart
 

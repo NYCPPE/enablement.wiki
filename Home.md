@@ -8,8 +8,9 @@ Welcome to the enablement wiki! See the [Contribution Guidelines](https://github
 - [How to Organize Production Lines](https://github.com/NYCPPE/enablement/wiki/How-to-Organzie-Production-Lines)
 - [How to Set Up a Fundraising Campaign](https://github.com/NYCPPE/enablement/wiki/How-to-Set-Up-a-Fundraising-Campaign)
 - [How to Manage Logistics](https://github.com/NYCPPE/enablement/wiki/How-to-Manage-Logistics)
+- [How to Engage the 3D Printing Community for Production](How-to-Engage-the-3D-Printing-Community-for-Production.md)
 
-### For Makers and Manufacturers 
+### For Makers and Manufacturers
 
 - [Shield Types and their Pros & Cons](https://github.com/NYCPPE/enablement/wiki/Shield-Types-and-their-Pros-&-Cons)
 
@@ -22,7 +23,7 @@ Welcome to the enablement wiki! See the [Contribution Guidelines](https://github
 
 ### For Couriers and Distributors
 
-- [How to Establish Contacts With Users](https://github.com/NYCPPE/enablement/wiki/How-to-Establish-Contacts-With-Users) 
+- [How to Establish Contacts With Users](https://github.com/NYCPPE/enablement/wiki/How-to-Establish-Contacts-With-Users)
 
 ### Meta
 

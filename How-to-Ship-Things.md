@@ -28,7 +28,9 @@ USPS and UPS charge most customers a fee for pickup, so it can be cheaper to dro
 
 # Packaging and labeling
 
-Use 3 inch wide packing tape.
+Use 3 inch wide packing tape. For particularly heavy boxes, consider using multiple nested boxes and plenty of padding, and tape up every seam on the box, not just the “main” flaps:
+
+
 
 ## FedEx Call Tag and Ground Call Tag
 

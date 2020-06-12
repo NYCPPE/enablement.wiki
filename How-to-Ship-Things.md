@@ -14,7 +14,7 @@ There are three main parcel carriers in the United States, FedEx, UPS and USPS. 
 
 USPS and UPS use much of the same infrastructure for their express and ground pickups. The same courier or truck can often pick up and deliver both express and ground shipments.
 
-FedEx Ground is a mostly separate network. FedEx Ground couriers do not pick up or deliver FedEx Express shipments, and vice versa.
+FedEx Ground is a mostly separate network. FedEx Ground drivers do not pick up or deliver FedEx Express shipments, and vice versa. FedEx Ground drivers are independent contractors with more flexibility in their work; sometimes this can work to your advantage, if you develop a good relationship with your local drivers, but it can also be a disadvantage because of how they are compensated.
 
 ## Accounts and pricing
 
@@ -22,15 +22,25 @@ FedEx allows any business to set up an account and receive 10% off retail prices
 
 USPS does not give discounts like this. UPS does, but it is much more difficult to establish a UPS account.
 
+If you are doing a lot of shipping as part of your distribution, consider using [EasyPost](https://www.easypost.com), which has a convenient shipping label API.
+
 ## Pickup
 
 USPS and UPS charge most customers a fee for pickup, so it can be cheaper to drop off parcels at a physical location. UPS and FedEx Express pickups can be requested same day. FedEx Ground pickups must be requested the day before.
 
 # Packaging and labeling
 
+## Packaging
+
 Use 3 inch wide packing tape. For particularly heavy boxes, consider using multiple nested boxes and plenty of padding, and tape up every seam on the box, not just the “main” flaps:
 
+[box tape drawing here]
 
+## Labels
+
+All the US carriers use a label that's a bit smaller than half a letter size sheet. Labels can be printed on standard paper and taped to the box, they can be printed on stickers (use glossy water-resistant stickers), or they can be printed on standard paper and placed inside an adhesive pouch:
+
+[photo of adhesive label pouch here]
 
 ## FedEx Call Tag and Ground Call Tag
 

@@ -26,6 +26,7 @@ Welcome to the enablement wiki! See the [Contribution Guidelines](https://github
  - [Finding Requests for PPE](https://github.com/NYCPPE/enablement/wiki/Finding-Requests-for-PPE)
  - [Organizing and Prioritizing Requests for PPE](https://github.com/NYCPPE/enablement/wiki/Organizing-&-Prioritizing-Requests-for-PPE)
  - [Confirming Needs & Setting Up Deliveries](https://github.com/NYCPPE/enablement/wiki/Confirming-Needs-&-Setting-Up-Deliveries)
+ - [Distribution Strategy](https://github.com/NYCPPE/enablement/wiki/Distribution-Strategy)
 
 ### Meta
 

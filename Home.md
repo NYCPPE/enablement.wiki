@@ -21,10 +21,11 @@ Welcome to the enablement wiki! See the [Contribution Guidelines](https://github
 - WISCs
   - [How to Prepare & Package WISCs](https://github.com/NYCPPE/enablement/wiki/How-to-Prepare-&-Package-WISCs)
 
-### For Couriers and Distributors
+### For Distributors and Couriers
 
  - [Finding Requests for PPE](https://github.com/NYCPPE/enablement/wiki/Finding-Requests-for-PPE)
- - [Organizing and Prioritizing Requests for PPE](https://github.com/NYCPPE/enablement/wiki/Organizing-&-Prioritizing-Requests-for-PPE) 
+ - [Organizing and Prioritizing Requests for PPE](https://github.com/NYCPPE/enablement/wiki/Organizing-&-Prioritizing-Requests-for-PPE)
+ - [Confirming Needs & Setting Up Deliveries](https://github.com/NYCPPE/enablement/wiki/Confirming-Needs-&-Setting-Up-Deliveries)
 
 ### Meta
 

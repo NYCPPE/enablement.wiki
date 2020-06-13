@@ -23,7 +23,7 @@ Welcome to the enablement wiki! See the [Contribution Guidelines](https://github
 
 ### For Couriers and Distributors
 
-- [How to Establish Contacts With Users](https://github.com/NYCPPE/enablement/wiki/How-to-Establish-Contacts-With-Users)
+- [Finding Requests for PPE](https://github.com/NYCPPE/enablement/wiki/Finding-Requests-for-PPE)
 
 ### Meta
 

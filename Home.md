@@ -23,7 +23,8 @@ Welcome to the enablement wiki! See the [Contribution Guidelines](https://github
 
 ### For Couriers and Distributors
 
-- [Finding Requests for PPE](https://github.com/NYCPPE/enablement/wiki/Finding-Requests-for-PPE)
+ - [Finding Requests for PPE](https://github.com/NYCPPE/enablement/wiki/Finding-Requests-for-PPE)
+ - [Organizing and Prioritizing Requests for PPE](https://github.com/NYCPPE/enablement/wiki/Organizing-&-Prioritizing-Requests-for-PPE) 
 
 ### Meta
 

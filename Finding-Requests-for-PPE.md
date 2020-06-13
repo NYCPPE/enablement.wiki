@@ -9,7 +9,7 @@
 ## Step 1: Set Up Intake
 
  - It’s important to get requests in one place and to stay organized as you get more requests or as new team members join. Have clear instructions for your team members.
- - Create an intake form where people can fill out requests. We recommend a Google Form. It’s important to collect all the information you will need to fulfill requests including what they need, quantity, contact info and delivery info. [Here’s a template](https://docs.google.com/forms/d/e/1FAIpQLScwaPIokgEel7exfRQMBEuQlOUTdYCc4UOhKelGtUwKms8ytg/viewform){target="_blank"} you can copy; it includes the following fields:
+ - Create an intake form where people can fill out requests. We recommend a Google Form. It’s important to collect all the information you will need to fulfill requests including what they need, quantity, contact info and delivery info. <a target="_blank" href='https://docs.google.com/forms/d/e/1FAIpQLScwaPIokgEel7exfRQMBEuQlOUTdYCc4UOhKelGtUwKms8ytg/viewform'>Here’s a template</a> you can copy; it includes the following fields:
    - Requesting organization name
    - What PPE do you want, and how many
    - Contact person info (name, role, phone, email)

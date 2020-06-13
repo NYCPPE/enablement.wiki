@@ -18,6 +18,7 @@ Welcome to the enablement wiki! See the [Contribution Guidelines](https://github
   - [How to Prepare & Package Verks](https://github.com/NYCPPE/enablement/wiki/How-to-Prepare-&-Package-Verks)
   - [Tips for Printing or Manufacturing Verk frames](https://github.com/NYCPPE/enablement/wiki/Tips-for-Printing-or-Manufacturing-Verk-frames)
   - [Tips for Hole Punching Verk Visors](https://github.com/NYCPPE/enablement/wiki/Tips-for-Hole-Punching-Verk-Visors)
+  - [Verk Quality Control](https://github.com/NYCPPE/enablement/wiki/Verk-QC)
 - WISCs
   - [How to Prepare & Package WISCs](https://github.com/NYCPPE/enablement/wiki/How-to-Prepare-&-Package-WISCs)
 

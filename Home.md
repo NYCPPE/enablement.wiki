@@ -22,8 +22,10 @@ Welcome to the enablement wiki! See the [Contribution Guidelines](https://github
 - WISCs
   - [How to Prepare & Package WISCs](https://github.com/NYCPPE/enablement/wiki/How-to-Prepare-&-Package-WISCs)
 
-- Materials in General
-  - [[All About Plastic Film]]
+- Materials and Manufacturing Processes in General
+  - [[Plastic Film]]
+  - [[Fabric and Elastic]]
+  - [[Injection Molding]]
 
 ### For Distributors and Couriers
 

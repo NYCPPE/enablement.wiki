@@ -5,3 +5,4 @@ TBD; some points (may deserve their own pages?)
  - shipping and storage
 
 [[How to Ship Things]]
+[[How to Buy Textiles from China]]

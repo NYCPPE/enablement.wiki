@@ -54,7 +54,7 @@ Remember you drawing upon the resources and expertise of the 3D Printing communi
 
 - Well-tested; you don't want to become a 3D-printing troubleshooting operation for everyone who is trying to make your design
 - Low material cost per unit; You're probably asking members of the public to bear these material costs so choose a design that isn't a filament-hog
-- Fast print time per unit; The quicker people can get these to you the better
+- Fast print time per unit; The quicker people can get these to you the better. But, keep [verk quality control](https://github.com/NYCPPE/enablement/wiki/Verk-QC) in mind!
 - Multiple units per print (vertical or horizontal stacking); People don't want to print one at a time--choose a design that can print several in a single print run, suitable for set-and-forget printing.
 - Low defect rate per print; Your design shouldn't require lots of tweaking and careful calibration, and should be generally-suitable for a low-cost printer without special training.
 - Compatibility with many material types and printer models; Don't choose a design that requires exotic materials. Most people will have PLA, ABS or maybe PETG on hand--make it work with any of those.

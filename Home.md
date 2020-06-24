@@ -34,6 +34,7 @@ Welcome to the enablement wiki! See the [Contribution Guidelines](https://github
  - [Confirming Needs & Setting Up Deliveries](https://github.com/NYCPPE/enablement/wiki/Confirming-Needs-&-Setting-Up-Deliveries)
  - [Distribution Strategy](https://github.com/NYCPPE/enablement/wiki/Distribution-Strategy)
  - [Gathering Feedback & Getting to Know your Recipients](https://github.com/NYCPPE/enablement/wiki/Gathering-Feedback-&-Getting-to-Know-your-Recipients)
+ - [Organizing Distribution Teams](https://github.com/NYCPPE/enablement/wiki/Organizing-Distribution-Teams)
 
 ### Meta
 

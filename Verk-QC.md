@@ -23,3 +23,6 @@ Much gratitude to all our contributors for every single frame donated - but here
 
  - **Stabby Verks**: if the printing procedure left serious jagged edges facing the forehead, we chose not to distribute due to severe discomfort (yes, these can be sanded off - but that adds a production step that would seriously reduce the amount of shields we could get in the field. Makers, if your frames look like this, please help salvage them by doing the sanding-down before donating if at all possible).
 ![](https://github.com/NYCPPE/enablement/raw/master/verks/badverkpics/scratchy-verk.jpg) 
+
+ - **No-loop Verks**: a common print error on verks is for the back loops to completely fill in, making it impossible to affix a band to improve fit.
+![](https://raw.githubusercontent.com/NYCPPE/enablement/master/verks/badverkpics/closed-loop-verk.jpg)
